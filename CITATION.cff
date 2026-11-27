@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this software and the companion data when reusing the analyses."
+title: "Jijel 2026 burned-area sensitivity and reference evaluation"
+type: software
+version: 1.0.0
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://github.com/ganamohammed-ai/jijel-fire-2026-burned-area-sensitivity"
+authors:
+  - family-names: Gana
+    given-names: Mohamed
+    orcid: "https://orcid.org/0000-0003-0775-6954"
+  - family-names: Touaba
+    given-names: Chaima
+    orcid: "https://orcid.org/0009-0004-8199-7769"
+references:
+  - type: data
+    title: "Data supporting sensitivity and reference evaluation of burned area mapping after the August 2026 Jijel fires in Algeria"
+    doi: "10.5281/zenodo.24612746"
+    authors:
+      - family-names: Gana
+        given-names: Mohamed
+      - family-names: Touaba
+        given-names: Chaima
